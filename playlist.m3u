@@ -1,0 +1,218 @@
+#EXTM3U
+#EXTM3U x-tvg-url="http://epg.51zmt.top:8000/e.xml,https://epg.112114.xyz/pp.xml,https://epg.pw/xmltv/epg_lite.xml"
+#EXTINF:-1 group-title="【该播放列表由www.iptv-search.com生成】",请到www.iptv-search.com获取最新直播源
+http://nas.hssvm.com:8888/udp/225.1.1.144:5002
+#EXTINF:-1 group-title="【该播放列表由www.iptv-search.com生成】",生成日期:2025-08-08
+http://nas.hssvm.com:8888/udp/225.1.1.144:5002
+#EXTINF:-1 group-title="【该播放列表由www.iptv-search.com生成】",请到www.iptv-search.com获取最新直播源
+http://nas.hssvm.com:8888/udp/225.1.1.144:5002
+#EXTINF:-1  group-title="mylist" tvg-logo="",CCTV5高清
+http://119.60.214.195:8089/hls/17/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="",CCTV少儿高清
+http://119.60.214.195:8089/hls/14/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="",CCTV新闻
+http://119.60.214.195:8089/hls/13/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="",CCTV12高清
+http://119.60.214.195:8089/hls/12/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="",CCTV11标清
+http://119.60.214.195:8089/hls/11/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="",CCTV10高清
+http://119.60.214.195:8089/hls/10/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="",CCTV9高清
+http://119.60.214.195:8089/hls/9/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="",CCTV8高清
+http://119.60.214.195:8089/hls/8/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="",CCTV7高清
+http://119.60.214.195:8089/hls/7/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="",CCTV6高清
+http://119.60.214.195:8089/hls/6/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="",CCTV5高清
+http://119.60.214.195:8089/hls/5/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="",CCTV4标清
+http://119.60.214.195:8089/hls/4/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="",CCTV3高清
+http://119.60.214.195:8089/hls/3/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="",CCTV2高清
+http://119.60.214.195:8089/hls/2/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="",CCTV1高清
+http://119.60.214.195:8089/hls/1/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="",CCTV5高清
+http://119.60.214.65:8089/hls/17/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="",CCTV少儿高清
+http://119.60.214.65:8089/hls/14/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="",CCTV新闻
+http://119.60.214.65:8089/hls/13/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="",CCTV12高清
+http://119.60.214.65:8089/hls/12/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="",CCTV11标清
+http://119.60.214.65:8089/hls/11/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="",CCTV10高清
+http://119.60.214.65:8089/hls/10/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="",CCTV9高清
+http://119.60.214.65:8089/hls/9/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="",CCTV8高清
+http://119.60.214.65:8089/hls/8/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="",CCTV7高清
+http://119.60.214.65:8089/hls/7/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="",CCTV6高清
+http://119.60.214.65:8089/hls/6/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="",CCTV5高清
+http://119.60.214.65:8089/hls/5/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="",CCTV4标清
+http://119.60.214.65:8089/hls/4/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="",CCTV3高清
+http://119.60.214.65:8089/hls/3/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="",CCTV2高清
+http://119.60.214.65:8089/hls/2/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="",CCTV1高清
+http://119.60.214.65:8089/hls/1/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="",CCTV5体育
+http://110.241.188.205:808/hls/17/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="",CCTV16外语
+http://110.241.188.205:808/hls/16/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="https://i.imgur.com/CCV0eRG.png",CCTV15音乐
+http://110.241.188.205:808/hls/15/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="",CCTV14少儿
+http://110.241.188.205:808/hls/14/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="",CCTV12社会与法
+http://110.241.188.205:808/hls/12/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="",CCTV11戏曲
+http://110.241.188.205:808/hls/11/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="",CCTV10科教
+http://110.241.188.205:808/hls/10/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="",CCTV9记录
+http://110.241.188.205:808/hls/9/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="",CCTV8电视剧
+http://110.241.188.205:808/hls/8/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="",CCTV7军事农业
+http://110.241.188.205:808/hls/7/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="",CCTV6电影
+http://110.241.188.205:808/hls/6/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="",CCTV5体育
+http://110.241.188.205:808/hls/5/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="",CCTV4国际
+http://110.241.188.205:808/hls/4/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="",CCTV3综艺
+http://110.241.188.205:808/hls/3/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="",CCTV2财经
+http://110.241.188.205:808/hls/2/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="",CCTV1综合
+http://110.241.188.205:808/hls/1/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="",CCTV5体育
+http://120.7.86.91:8888/hls/17/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="https://iptv-search.com/static/channellogo/img/CCTV15.png",CCTV15
+http://120.7.86.91:8888/hls/15/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="",CCTV14少儿
+http://120.7.86.91:8888/hls/14/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="",CCTV13新闻
+http://120.7.86.91:8888/hls/13/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="",CCTV12社会与法
+http://120.7.86.91:8888/hls/12/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="",CCTV11戏曲
+http://120.7.86.91:8888/hls/11/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="",CCTV10科教
+http://120.7.86.91:8888/hls/10/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="",CCTV9记录
+http://120.7.86.91:8888/hls/9/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="",CCTV8电视剧
+http://120.7.86.91:8888/hls/8/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="",CCTV7军事农业
+http://120.7.86.91:8888/hls/7/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="",CCTV6电影
+http://120.7.86.91:8888/hls/6/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="",CCTV5体育
+http://120.7.86.91:8888/hls/5/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="",CCTV4国际
+http://120.7.86.91:8888/hls/4/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="",CCTV3综艺
+http://120.7.86.91:8888/hls/3/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="",CCTV2财经
+http://120.7.86.91:8888/hls/2/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="",CCTV1综合
+http://120.7.86.91:8888/hls/1/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="https://iptv-search.com/static/channellogo/img/CCTV2.png",CCTV2
+http://39.164.160.249:9901/tsfile/live/0002_1.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="https://iptv-search.com/static/channellogo/img/CCTV11.png",CCTV11
+http://39.164.160.249:9901/tsfile/live/0011_1.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="https://iptv-search.com/static/channellogo/img/CCTV14.png",CCTV14
+http://39.164.160.249:9901/tsfile/live/0014_1.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="https://iptv-search.com/static/channellogo/img/CCTV15.png",CCTV15
+http://39.164.160.249:9901/tsfile/live/0015_1.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="https://iptv-search.com/static/channellogo/img/CCTV16.png",CCTV16
+http://58.17.48.228:808/hls/25/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="https://iptv-search.com/static/channellogo/img/CCTVfyzq.png",CCTV风云足球
+http://120.238.94.10:9901/tsfile/live/1087_1.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="https://iptv-search.com/static/channellogo/img/CCTV17.png",CCTV17
+http://120.238.94.10:9901/tsfile/live/1048_1.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="https://i.imgur.com/OK8mdJV.png",CCTV5+
+http://58.221.214.82:9901/tsfile/live/0016_1.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="https://iptv-search.com/static/channellogo/img/CCTV16.png",CCTV16
+http://58.221.214.82:9901/tsfile/live/0002_2.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="https://iptv-search.com/static/channellogo/img/CCTV9.png",CCTV9
+http://39.164.160.249:9901/tsfile/live/0009_1.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="https://iptv-search.com/static/channellogo/img/CCTV1.png",CCTV1
+http://58.19.43.46:9901/tsfile/live/1020_1.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="https://iptv-search.com/static/channellogo/img/CCTV5.png",CCTV5
+http://58.19.43.46:9901/tsfile/live/1024_1.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="https://iptv-search.com/static/channellogo/img/CCTV13.png",CCTV13
+http://39.164.160.249:9901/tsfile/live/0013_1.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="https://iptv-search.com/static/channellogo/img/CCTV1.png",CCTV1
+http://z.b.bkpcp.top/m.php?id=cctv1
+#EXTINF:-1  group-title="mylist" tvg-logo="https://iptv-search.com/static/channellogo/img/CCTV3.png",CCTV3
+http://z.b.bkpcp.top/m.php?id=cctv3
+#EXTINF:-1  group-title="mylist" tvg-logo="https://iptv-search.com/static/channellogo/img/CCTV4.png",CCTV4
+http://z.b.bkpcp.top/m.php?id=cctv4
+#EXTINF:-1  group-title="mylist" tvg-logo="https://iptv-search.com/static/channellogo/img/CCTV5.png",CCTV5
+http://z.b.bkpcp.top/m.php?id=cctv5
+#EXTINF:-1  group-title="mylist" tvg-logo="https://i.imgur.com/OK8mdJV.png",CCTV5+
+http://z.b.bkpcp.top/m.php?id=cctv5p
+#EXTINF:-1  group-title="mylist" tvg-logo="https://iptv-search.com/static/channellogo/img/CCTV6.png",CCTV6
+http://z.b.bkpcp.top/m.php?id=cctv6
+#EXTINF:-1  group-title="mylist" tvg-logo="https://iptv-search.com/static/channellogo/img/CCTV8.png",CCTV8
+http://z.b.bkpcp.top/m.php?id=cctv8
+#EXTINF:-1  group-title="mylist" tvg-logo="https://iptv-search.com/static/channellogo/img/CCTV11.png",CCTV11
+http://z.b.bkpcp.top/m.php?id=cctv11
+#EXTINF:-1  group-title="mylist" tvg-logo="https://iptv-search.com/static/channellogo/img/CCTV13.png",CCTV13
+http://z.b.bkpcp.top/m.php?id=cctv13
+#EXTINF:-1  group-title="mylist" tvg-logo="https://iptv-search.com/static/channellogo/img/CCTV15.png",CCTV15
+http://z.b.bkpcp.top/m.php?id=cctv15
+#EXTINF:-1  group-title="mylist" tvg-logo="https://iptv-search.com/static/channellogo/img/CCTV2.png",CCTV2
+http://z.b.bkpcp.top/m.php?id=cctv2
+#EXTINF:-1  group-title="mylist" tvg-logo="https://iptv-search.com/static/channellogo/img/CCTV7.png",CCTV7
+http://z.b.bkpcp.top/m.php?id=cctv7
+#EXTINF:-1  group-title="mylist" tvg-logo="https://iptv-search.com/static/channellogo/img/CCTV9.png",CCTV9
+http://z.b.bkpcp.top/m.php?id=cctv9
+#EXTINF:-1  group-title="mylist" tvg-logo="https://iptv-search.com/static/channellogo/img/CCTV10.png",CCTV10
+http://z.b.bkpcp.top/m.php?id=cctv10
+#EXTINF:-1  group-title="mylist" tvg-logo="https://iptv-search.com/static/channellogo/img/CCTV12.png",CCTV12
+http://z.b.bkpcp.top/m.php?id=cctv12
+#EXTINF:-1  group-title="mylist" tvg-logo="https://iptv-search.com/static/channellogo/img/CCTV14.png",CCTV14
+http://z.b.bkpcp.top/m.php?id=cctv14
+#EXTINF:-1  group-title="mylist" tvg-logo="https://iptv-search.com/static/channellogo/img/CCTV17.png",CCTV17
+http://z.b.bkpcp.top/m.php?id=cctv17
+#EXTINF:-1  group-title="mylist" tvg-logo="https://iptv-search.com/static/channellogo/img/CCTV10.png",CCTV10
+http://39.164.160.249:9901/tsfile/live/0010_1.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="https://iptv-search.com/static/channellogo/img/CCTV9.png",CCTV9
+http://119.32.12.17:2901/udp/224.1.100.29:11111
+#EXTINF:-1  group-title="mylist" tvg-logo="https://iptv-search.com/static/channellogo/img/CCTV5.png",CCTV5
+http://58.19.38.162:9901/tsfile/live/0005_1.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="https://iptv-search.com/static/channellogo/img/CCTV6.png",CCTV6
+http://58.19.38.162:9901/tsfile/live/0006_1.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="https://iptv-search.com/static/channellogo/img/CCTV8.png",CCTV8
+http://58.19.38.162:9901/tsfile/live/0008_1.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="https://iptv-search.com/static/channellogo/img/CCTV16.png",CCTV16
+http://219.135.180.210:18888/hls/31/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="https://iptv-search.com/static/channellogo/img/CCTV4.png",CCTV4
+http://58.58.111.222:808/hls/4/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="https://iptv-search.com/static/channellogo/img/CCTV9.png",CCTV9
+http://58.58.111.222:808/hls/10/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="https://iptv-search.com/static/channellogo/img/CCTV10.png",CCTV10
+http://58.58.111.222:808/hls/11/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="https://iptv-search.com/static/channellogo/img/CCTV1.png",CCTV1
+http://58.58.111.222:808/hls/1/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="https://iptv-search.com/static/channellogo/img/CCTV7.png",CCTV7
+http://58.58.111.222:808/hls/8/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="https://iptv-search.com/static/channellogo/img/CCTV12.png",CCTV12
+http://58.58.111.222:808/hls/13/index.m3u8
+#EXTINF:-1  group-title="mylist" tvg-logo="https://iptv-search.com/static/channellogo/img/CCTV13.png",CCTV13
+https://event.pull.hebtv.com/jishi/cp1.m3u8
